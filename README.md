@@ -48,9 +48,15 @@ Files go to `${XDG_CONFIG_HOME:-$HOME/.config}/opencode/`:
 | `commands/lakonic.md` | `/lakonic on` or `/lakonic off` in the current conversation. |
 | `commands/lakonic-review.md` | `/lakonic-review` checks current changes for safe simplifications. |
 | `commands/lakonic-audit.md` | `/lakonic-audit` looks for worthwhile simplifications across a repository. |
+| `commands/lakonic-port.md` | `/lakonic-port` prepares the current repo for a move and checks recovery from its remote. |
 
 The on/off command is a **conversation instruction**, not a persistent OpenCode
 setting. The review and audit commands report findings; they do not edit files.
+
+Before reinstalling your machine, open each repo in OpenCode and run
+`/lakonic-port`. It can commit and push reviewed work, then tests recovery in a
+fresh temporary clone. Its verdict applies to that checkout only; it does not
+delete the checkout or back up the computer.
 
 ## Preview and conflict handling
 

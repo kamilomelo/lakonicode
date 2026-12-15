@@ -63,6 +63,7 @@ files=(
     commands/lakonic.md
     commands/lakonic-review.md
     commands/lakonic-audit.md
+    commands/lakonic-port.md
 )
 
 declare -A owned=() actions=() hashes=()
